@@ -1,0 +1,84 @@
+form {
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    font-size: small;
+    margin-top: 5px;
+    height: 4px;
+    border: 10px;
+    border-color: aqua;
+    
+
+
+   
+    }
+h1 {
+    font-family: Arial;
+    text-align: center;
+    font-weight: bolder;
+    
+}
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    color: rgba(0, 111, 111, );
+    background-color: rgb(68, 61, 61);
+    border-color: aqua;
+    
+    }
+
+
+input {
+    margin-bottom: 5px;
+    font-style: italic;
+    border-color: aqua;
+
+
+    ;
+}
+label {
+    font-size: small;
+    border-color: aqua;
+    
+}
+select {
+    margin-top: 5px;
+    border-color: aqua;
+    font-style: italic;
+    font-weight: lighter;
+    
+}
+
+fieldset {
+    background-color: rgb(112, 100, 100);
+    border-color: aqua;
+    
+}
+
+h1 {
+    font-weight:bolder;
+    background-color: brown;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #111;
+}

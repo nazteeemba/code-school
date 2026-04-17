@@ -1,0 +1,175 @@
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        body {
+            display: grid;
+            grid-template-areas:
+                "navbar  navbar"
+                "sidebar ac"
+                "footer  footer";
+            grid-template-columns: 200px 1fr;
+            grid-template-rows: 60px 1fr auto;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+
+        }
+        .navbar {
+            grid-area: navbar;
+            display: flex;
+            align-items: center;
+            position: sticky;
+            top: 0%;
+            gap: 20px;
+            padding: 0 20px;
+            background: brown;
+            color: white;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .navbar a:hover {
+            color: orange;
+        }
+
+        .bow {
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: none;
+            margin-left: 100px
+        }
+        .sidebar {
+            grid-area: sidebar;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 20px 12px;
+            background: brown
+        }
+
+        .sidebar a {
+            color: #ccc;
+            text-decoration: none;
+            font-size: 14px;
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+
+        .sidebar a:hover {
+            background: orange;
+            color: white;
+        }
+
+        .ac {
+            grid-area: ac;
+            padding: 20px;
+        }
+
+        .ac header {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 16px;
+        }
+
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 16px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .card h3 {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 6px;
+        }
+
+        .card p {
+            font-size: 22px;
+            font-weight: bold;
+            color: #222;
+        }
+
+        footer {
+            grid-area: footer;
+            background:brown;
+            color: white;
+            padding: 24px 20px;
+            position: sticky;
+            bottom: 0px
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 100px;
+            
+        }
+
+        .no1, .no2, .no3, .no4 {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .no1 a, .no2 a, .no3 a, .no4 a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 13px;
+        }
+
+        .no1 a:hover, .no2 a:hover,
+        .no3 a:hover, .no4 a:hover {
+            color: orange;
+        }
+
+@media (max-width: 400px) {
+    body {
+        background-color: blue;
+    }
+    .navbar {
+        background-color: bisque;
+        color: green;
+        position: sticky;
+        top: 0px;
+        
+    }
+    .navbar a:hover {
+        background-color: aqua;
+        color: red;
+    }
+
+    footer {
+background-color: antiquewhite; 
+position: sticky;
+bottom: 0px;   
+}
+    .sidebar {
+        background-color: antiquewhite;
+        color: green;
+    }
+    .sidebar a:hover {
+        background-color: aqua;
+        color: red;
+    }
+    .container {
+        background-color: antiquewhite;
+        color: green;
+    }
+}

@@ -1,0 +1,42 @@
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    text-shadow: 20px 15px 05px rgba(201, 140, 8, 0.897);
+    
+    font-size: 40px;
+
+}
+
+#abuja {
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    margin: auto;
+    font-size: 10px;
+    color: white;
+    border-radius: 25%;
+    box-shadow: 1px 20px 10px rgba(234, 227, 227, 0.7);
+    padding: 25px;
+
+}
+
+#abuja .txt{
+    font-size: 50px;
+    color: black;
+    text-align: center;
+    margin: auto;
+    text-shadow: 20px 10px 5px rgba(97, 8, 49, 0.274);
+    
+}
+
+#star {
+    display: inline-block;
+    width: 200px;
+    height: 200px;
+    background-color: bisque;
+    padding: 25px;
+    box-shadow: 20px 10px 5px rgba(97, 8, 49, 0.274);
+    border-radius: 25%;
+    
+}

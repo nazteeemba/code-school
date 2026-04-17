@@ -1,0 +1,14 @@
+h1 {
+    height: 40px;
+    width: auto;
+}
+
+@media (max-width: 400px) {
+    body {
+        background-color: blue;
+    }
+    h2 {
+        color: aquamarine;
+        font-size: 5px;
+    }
+}

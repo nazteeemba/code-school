@@ -1,0 +1,66 @@
+.container {
+    background-color:  gray;
+    width: 90vw;
+    height: 50vh;
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+    bottom: 2px solid black;
+    box-shadow: 0px 10px 15px rgba(0, 0, 0, 0.5);
+     transition-property: background-color;
+    transition-duration: 3s;
+    transition-timing-function: linear;
+    transition-delay: 1s;
+    animation: bounce;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-delay: 1s;
+ 
+
+
+
+
+
+}
+button {
+    margin-top: 20px;
+    padding: 5px 5px;
+    font-size: 10px;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+
+    
+
+}
+
+
+.container:hover {
+    background-color: red;
+    transform: scale(-0.5);
+
+    
+}
+
+@keyframes bounce {
+    0% { 
+        background-color: brown;
+        transform: translatex(10px);
+        columns: blue;
+    }
+
+    50% { 
+        background-color: blueviolet;
+        transform: translatex(50px);
+        color: orange;
+    }
+
+    100%  {
+        background-color: green;
+        transform: translatex(100px);
+        color: azure;
+    }
+  
+}
